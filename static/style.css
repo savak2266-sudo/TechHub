@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap');
+
+:root{
+  --bg: #050816;
+  --card: rgba(255,255,255,0.06);
+  --text: #ffffff;
+  --muted: #94a3b8;
+  --primary: #3b82f6;
+}
+
+body.light{
+  --bg: #f1f5f9;
+  --card: rgba(0,0,0,0.05);
+  --text: #0f172a;
+  --muted: #334155;
+  --primary: #2563eb;
+}
+
+body{
+  margin:0;
+  font-family: Vazirmatn, sans-serif;
+  background: radial-gradient(circle at top,var(--bg),#020617);
+  color:var(--text);
+  transition:0.4s;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  padding:15px;
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  position:sticky;
+  top:0;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav a{
+  color:var(--text);
+  text-decoration:none;
+  padding:8px 14px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:var(--primary);
+  transform:translateY(-2px);
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+  animation: fadeIn 1s ease;
+}
+
+.hero h1{
+  font-size:42px;
+  margin:0;
+}
+
+.hero p{
+  color:var(--muted);
+}
+
+/* GRID */
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+  padding:30px;
+  max-width:1000px;
+  margin:auto;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(14px);
+  padding:20px;
+  border-radius:18px;
+  transition:0.4s;
+  animation: slideUp 0.6s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.03);
+  border-color:var(--primary);
+}
+
+.card h2{
+  color:var(--primary);
+}
+
+.card p{
+  color:var(--muted);
+}
+
+/* BUTTON */
+button{
+  margin-top:10px;
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),#1d4ed8);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(-20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes slideUp{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  color:var(--muted);
+}
+
+/* THEME BUTTON */
+.theme-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  padding:12px 15px;
+  border-radius:50px;
+  background:var(--primary);
+  color:white;
+  cursor:pointer;
+  border:none;
+}	
+
